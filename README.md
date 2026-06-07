@@ -65,6 +65,19 @@ npm install
 ```bash
 node app.js
 ```
+## Environment Variables
+
+Create a `.env` file and add:
+
+ATLASDB_URL=your_mongodb_connection_string
+
+SECRET=your_session_secret
+
+CLOUD_NAME=your_cloudinary_cloud_name
+
+CLOUD_API_KEY=your_cloudinary_api_key
+
+CLOUD_API_SECRET=your_cloudinary_api_secret
 
 ## Future Improvements
 
