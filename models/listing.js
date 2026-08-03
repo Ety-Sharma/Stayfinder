@@ -12,18 +12,19 @@ const listingSchema = new Schema({
 
     },
     image: {
-       // type:String,
-       filename:{
-        type:String,
-        default:"listingimage",
-       },
+       url:String,
+       __filename:String,
+    //    filename:{
+    //     type:String,
+    //     default:"listingimage",
+    //    },
        
-       url:{
-        type:String,
-        default:"https://unsplash.com/photos/a-cup-of-coffee-sitting-on-top-of-a-bed-next-to-a-window-M43h7IwSPcI",
-        set: (v) =>
-            v==""?"https://unsplash.com/photos/a-cup-of-coffee-sitting-on-top-of-a-bed-next-to-a-window-M43h7IwSPcI":v,
-       },
+    //    url:{
+    //     type:String,
+    //     default:"https://unsplash.com/photos/a-cup-of-coffee-sitting-on-top-of-a-bed-next-to-a-window-M43h7IwSPcI",
+    //     set: (v) =>
+    //         v==""?"https://unsplash.com/photos/a-cup-of-coffee-sitting-on-top-of-a-bed-next-to-a-window-M43h7IwSPcI":v,
+    //    },
     },
     price:Number,
     location:String,

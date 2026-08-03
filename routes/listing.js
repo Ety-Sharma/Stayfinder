@@ -17,14 +17,13 @@ router
 .get(wrapAsync( listingController.index))
 //create route
 
-// .post(isLoggedIn, 
-    
-//     validateListing,
-//     wrapAsync(listingController.createListing));
 
-    .post( upload.single('listing[image]'), (req,res)=>{
-        res.send(req.file);
-    });
+.post(isLoggedIn, 
+    
+    upload.single("listing[image]"),
+       validateListing,
+   wrapAsync(listingController.createListing)
+);
 
 //new route
 router.get("/new",isLoggedIn,listingController.renderNewForm);
@@ -38,6 +37,8 @@ router
 .put(
     isLoggedIn,
     isOwner ,
+    upload.single("listing[image]"),
+
     validateListing,
     wrapAsync(listingController.updateListing))
     //Delete Route
